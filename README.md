@@ -7,16 +7,18 @@
 
 <style>
 :root {
-  --primary: #4b2e83;
+  --primary: #6a3fb5;
   --primary-light: #6a3fb5;
-  --background: #f4f2fa;
+  --background: #ffffff;
   --card-bg: #ffffff;
   --text-dark: #1f1f2e;
 }
 
-* { 
-  box-sizing: border-box; 
-  word-break: keep-all;
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  hyphens: none;
 }
 
 body {
@@ -29,16 +31,21 @@ body {
   overflow-x: hidden;
 }
 
-body, div, span, strong, p, h1, h2, h3 {
-  word-break: keep-all;
-  overflow-wrap: normal;
-  white-space: normal;
+.cost {
+  color: var(--primary);
+  font-weight: 700;
+  white-space: nowrap;
 }
 
-.cost { 
-  color: var(--primary); 
-  font-weight: 700; 
+.footer strong {
   white-space: nowrap;
+}
+
+.node,
+.node span,
+.node strong {
+  word-break: normal;
+  overflow-wrap: anywhere;
 }
 
 .cover {
@@ -49,7 +56,7 @@ body, div, span, strong, p, h1, h2, h3 {
   align-items: center;
   text-align: center;
   padding: 24px;
-  background: linear-gradient(135deg,var(--primary),var(--primary-light));
+  background: var(--primary);
   color: white;
 }
 
@@ -77,9 +84,7 @@ body, div, span, strong, p, h1, h2, h3 {
   transition: all .3s ease;
 }
 
-.start-btn:hover {
-  transform: translateY(-2px);
-}
+.start-btn:hover { transform: translateY(-2px); }
 
 .section { padding: 30px 16px 60px 16px; }
 
@@ -94,7 +99,7 @@ body, div, span, strong, p, h1, h2, h3 {
   font-size: 1rem;
   transition: all .3s ease;
   position: relative;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .node:hover { transform: translateY(-2px); }
@@ -106,10 +111,7 @@ body, div, span, strong, p, h1, h2, h3 {
   background: linear-gradient(135deg,#ffffff,#f3effc);
 }
 
-.clickable-title {
-  font-weight: 700;
-  color: var(--primary);
-}
+.clickable-title { font-weight: 700; color: var(--primary); }
 
 .hint {
   font-size: 0.75rem;
@@ -152,12 +154,6 @@ body, div, span, strong, p, h1, h2, h3 {
   font-size: 0.9rem;
   color: #777;
   background: #ffffff;
-  word-break: keep-all;
-}
-
-.footer strong { 
-  color: var(--primary); 
-  white-space: nowrap;
 }
 
 @media (max-width: 768px) {
